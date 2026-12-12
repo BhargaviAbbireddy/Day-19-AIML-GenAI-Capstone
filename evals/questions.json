@@ -1,0 +1,27 @@
+﻿[
+  {
+    "question": "How many casual leaves are employees eligible for?",
+    "expected_source": "leave_policy.txt",
+    "expected_keyword": "12 casual leaves"
+  },
+  {
+    "question": "How many sick leaves do employees receive?",
+    "expected_source": "leave_policy.txt",
+    "expected_keyword": "12 sick leaves"
+  },
+  {
+    "question": "Who approves work from home requests?",
+    "expected_source": "work_from_home.txt",
+    "expected_keyword": "manager approval"
+  },
+  {
+    "question": "How many days in advance should planned leave be requested?",
+    "expected_source": "leave_policy.txt",
+    "expected_keyword": "3 days"
+  },
+  {
+    "question": "What should employees do during emergency leave?",
+    "expected_source": "leave_policy.txt",
+    "expected_keyword": "informed to the manager immediately"
+  }
+]

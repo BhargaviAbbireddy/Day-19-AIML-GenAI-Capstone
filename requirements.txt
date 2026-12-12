@@ -1,0 +1,9 @@
+﻿fastapi
+uvicorn[standard]
+sentence-transformers
+rank-bm25
+faiss-cpu
+numpy
+slowapi
+httpx
+pytest
